@@ -1,0 +1,9 @@
+{
+  "enabledPlugins": {
+    "moonwise-skills@moonwise-skills": true
+  },
+  "project": {
+    "name": "claude-peak-hours",
+    "description": "macOS menubar peak productivity hours visualization"
+  }
+}
